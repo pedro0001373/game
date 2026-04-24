@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprite Creator"
+  short_description: "Create consistent 2D game sprites"
+  default_prompt: "Use $create-sprites to define, generate, and package a cohesive set of 2D game sprites with consistent style and export specs."
